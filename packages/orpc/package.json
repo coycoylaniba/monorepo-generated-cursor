@@ -1,0 +1,23 @@
+{
+  "name": "@repo/orpc",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./router": "./src/router.ts"
+  },
+  "scripts": {
+    "type-check": "tsc --noEmit",
+    "lint": "biome check ."
+  },
+  "dependencies": {
+    "@orpc/server": "^0.4.1",
+    "@orpc/client": "^0.4.1",
+    "@orpc/server/node": "^0.4.1"
+  },
+  "devDependencies": {
+    "@repo/biomejs": "workspace:*",
+    "typescript": "^5.6.3"
+  }
+}

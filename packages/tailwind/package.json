@@ -1,0 +1,19 @@
+{
+  "name": "@repo/tailwind",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./config": "./tailwind.config.ts"
+  },
+  "files": [
+    "tailwind.config.ts"
+  ],
+  "scripts": {
+    "type-check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.6.3"
+  }
+}
